@@ -428,7 +428,7 @@
             typeof t.id === "string" && /^[A-Za-z0-9_-]+$/.test(t.id) &&
             !ids.has(t.id) &&
             typeof t.name === "string" && t.name.trim().length > 0 &&
-            Number.isSafeInteger(t.stars) && t.stars > 0 &&
+            Number.isSafeInteger(t.stars) && t.stars >= 0 &&
             typeof t.cpu === "string" &&
             typeof t.ram === "string" &&
             typeof t.disk === "string" &&
